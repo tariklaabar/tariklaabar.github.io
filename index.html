@@ -10,14 +10,6 @@
 
 <style>
 
-:root{
-    --primary:#2563eb;
-    --dark:#0f172a;
-    --accent:#38bdf8;
-    --light:#f8fafc;
-    --gray:#64748b;
-}
-
 *{
     margin:0;
     padding:0;
@@ -26,8 +18,8 @@
 }
 
 body{
-    background:#f1f5f9;
-    color:#334155;
+    background:#f4f7fb;
+    color:#1e293b;
 }
 
 /* HERO SECTION */
@@ -41,7 +33,7 @@ body{
     max-width:1200px;
     margin:auto;
     display:grid;
-    grid-template-columns:320px 1fr;
+    grid-template-columns:300px 1fr;
     gap:50px;
     align-items:center;
 }
@@ -49,42 +41,46 @@ body{
 .profile-img{
     width:280px;
     height:280px;
-    border-radius:50%;
     object-fit:cover;
-    border:6px solid rgba(255,255,255,.15);
+    border-radius:50%;
+    border:6px solid rgba(255,255,255,0.15);
     box-shadow:0 20px 50px rgba(0,0,0,.35);
 }
 
 .hero-text h1{
     color:white;
-    font-size:58px;
+    font-size:56px;
     line-height:1.1;
     margin-bottom:10px;
 }
 
 .hero-text h2{
-    color:var(--accent);
+    color:#60a5fa;
+    font-size:24px;
     font-weight:500;
     margin-bottom:20px;
-    font-size:24px;
 }
 
 .hero-text p{
     color:#dbeafe;
     line-height:1.9;
-    max-width:700px;
-    margin-bottom:30px;
     font-size:17px;
+    max-width:720px;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
 }
 
 .btn{
-    display:inline-block;
     padding:14px 28px;
     border-radius:12px;
     text-decoration:none;
-    font-weight:500;
-    margin-right:12px;
-    transition:.3s;
+    font-weight:600;
+    transition:0.3s;
 }
 
 .btn-primary{
@@ -105,10 +101,10 @@ body{
     background:#e2e8f0;
 }
 
-/* CONTACT */
+/* CONTACTS */
 
 .contact{
-    padding:50px 25px;
+    padding:60px 25px;
 }
 
 .container{
@@ -118,11 +114,11 @@ body{
 
 .section-title{
     text-align:center;
-    margin-bottom:30px;
+    margin-bottom:35px;
 }
 
 .section-title h2{
-    font-size:36px;
+    font-size:42px;
     color:#0f172a;
 }
 
@@ -134,11 +130,11 @@ body{
 
 .card{
     background:white;
+    border-radius:20px;
     padding:25px;
-    border-radius:18px;
-    box-shadow:0 8px 25px rgba(0,0,0,.08);
     text-align:center;
-    transition:.3s;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+    transition:0.3s;
 }
 
 .card:hover{
@@ -147,17 +143,27 @@ body{
 
 .card h3{
     color:#2563eb;
-    margin-bottom:10px;
+    margin-bottom:15px;
 }
 
 .card p{
     color:#64748b;
+    font-size:16px;
 }
 
-.card a{
-    color:#2563eb;
+.social-btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
     text-decoration:none;
-    word-break:break-word;
+    padding:10px 18px;
+    border-radius:10px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.social-btn:hover{
+    background:#1d4ed8;
 }
 
 /* FOOTER */
@@ -166,14 +172,10 @@ footer{
     background:#0f172a;
     color:white;
     text-align:center;
-    padding:25px;
+    padding:20px;
 }
 
-footer p{
-    opacity:.85;
-}
-
-/* RESPONSIVE */
+/* MOBILE */
 
 @media(max-width:900px){
 
@@ -189,29 +191,22 @@ footer p{
 }
 
 .hero-text h1{
-    font-size:42px;
+    font-size:40px;
 }
 
 .hero-text h2{
     font-size:20px;
 }
 
-.hero-text p{
-    margin-left:auto;
-    margin-right:auto;
-}
-
-.btn{
-    display:block;
-    margin:10px auto;
-    max-width:220px;
+.hero-buttons{
+    justify-content:center;
 }
 
 }
 
 </style>
-
 </head>
+
 <body>
 
 <section class="hero">
@@ -238,13 +233,19 @@ improve productivity, and accelerate digital transformation through
 innovative, scalable, and user-centered solutions.
 </p>
 
+<div class="hero-buttons">
+
 <a href="mailto:tariklaabar@gmail.com" class="btn btn-primary">
 Contact Me
 </a>
 
-<a href="https://www.linkedin.com/in/tariklaabar/" target="_blank" class="btn btn-secondary">
-LinkedIn Profile
+<a href="https://www.linkedin.com/in/tariklaabar/"
+target="_blank"
+class="btn btn-secondary">
+Let's Connect
 </a>
+
+</div>
 
 </div>
 
@@ -269,29 +270,35 @@ LinkedIn Profile
 
 <div class="card">
 <h3>✉️ Email</h3>
-<a href="mailto:tariklaabar@gmail.com">
-tariklaabar@gmail.com
+<a href="mailto:tariklaabar@gmail.com" class="social-btn">
+Send Email
 </a>
 </div>
 
 <div class="card">
 <h3>💼 LinkedIn</h3>
-<a href="https://www.linkedin.com/in/tariklaabar/" target="_blank">
-linkedin.com/in/tariklaabar
+<a href="https://www.linkedin.com/in/tariklaabar/"
+target="_blank"
+class="social-btn">
+Visit Profile
 </a>
 </div>
 
 <div class="card">
 <h3>📸 Instagram</h3>
-<a href="https://www.instagram.com/tarik_laabar" target="_blank">
-@tarik_laabar
+<a href="https://www.instagram.com/tarik_laabar"
+target="_blank"
+class="social-btn">
+Let's Connect
 </a>
 </div>
 
 <div class="card">
 <h3>📘 Facebook</h3>
-<a href="https://www.facebook.com/share/1CUQMqYm5Y/?mibextid=wwXIfr" target="_blank">
-View Facebook Profile
+<a href="https://www.facebook.com/share/1CUQMqYm5Y/?mibextid=wwXIfr"
+target="_blank"
+class="social-btn">
+Let's Connect
 </a>
 </div>
 
